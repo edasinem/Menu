@@ -54,21 +54,20 @@ body {
 }
 
 .glass-img {
-    width: 180px; 
-    height: 180px;
+    width: 100%; 
+    height: 100%; 
+    min-height: 180px; /* Çok küçük ekranlarda aşırı küçülmesini engellemek için */
 
-    /* Resmin kutuyu tam doldurmasını ve bozulmamasını sağlar */
     object-fit: cover; 
-    
-    /* Resmin odak noktasını merkezde tutar */
     object-position: center; 
 
-    /* Kenar yumuşatma ve çerçeve */
-    border-radius: 10px; 
-    border: 3px solid rgba(255, 255, 255, 0.5);
-    
-    /* Resmin üzerine hafif bir gölge (derinlik katar) */
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 0 15px 15px 0; /* Sadece sağ köşeleri yuvarla */
+    box-shadow: none; 
+}
+
+/* Resim kısa kalmasın diye kartın içindeki satırın yüksekliğini sabitle */
+.card .row.g-0 {
+    height: 100%;
 }
 
 .foodTitle{

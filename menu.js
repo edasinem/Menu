@@ -59,22 +59,22 @@ function loadChinaMenu() {
 function foodCardDesign(foods) {
     menuContainer.innerHTML += `
        <div class="col-md-6 mb-4">
-            <div class="card h-100 shadow-sm">
-                <div class="row g-0">
-                    <div class="col-md-4">
-                        <img src="${foods.img}" class="img-fluid rounded-start h-100 glass-img" alt="${foods.title}">
-                    </div>
+            <div class="card h-100 shadow-sm border-0"> 
+                 <div class="row g-0 h-100"> 
+                     <div class="col-md-4">
+                        <img src="${foods.img}" class="glass-img h-100" alt="${foods.title}">
+                     </div>
                     <div class="col-md-8">
-                        <div class="card-body">
-                          <div class="d-flex">
-                            <h5 class="card-title me-auto foodTitle">${foods.title}</h5>
-                            <p class="card-text fw-bold foodTitle">${foods.price}</p>
-                          </div>
-                            <p class="card-text text-muted mt-4">${foods.desc}</p>
+                        <div class="card-body d-flex flex-column h-100">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <h5 class="card-title foodTitle mb-0">${foods.title}</h5>
+                                <p class="card-text fw-bold foodTitle ms-2">${foods.price}</p>
+                            </div>
+                            <p class="card-text text-muted mt-3 small">${foods.desc}</p>
                         </div>
                     </div>
                 </div>
             </div>
         </div>     
-        `
+    `
 }
