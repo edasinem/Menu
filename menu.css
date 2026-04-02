@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #DAE2F8;
+    /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #c07d7d, #e0e5f4);
+    /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #b59f9f, #e3e8f5);
+    /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+.navbar-background {
+    background-color: #785c5c;
+}
+
+.brand {
+    font-family: "Segoe Script";
+    color: rgb(72, 11, 11);
+}
+
+.brand:hover {
+    color: rgb(137, 54, 54);
+}
+
+#navbarNav {
+    margin-bottom: 5px;
+}
+
+
+/* Menünün daralınca yan yana kalmaya çalışıp taşmasını engeller */
+.navbar-nav {
+    flex-direction: row !important; /* Küçük ekranda bile yan yana tutar */
+    flex-wrap: wrap; /* Sığmazsa aşağı atar */
+    gap: 15px;
+}
+
+.navbar-collapse {
+    display: flex !important;
+    flex-basis: auto;
+}
+
+#pTag {
+    margin: 0 10px 10px 0;
+    color: rgb(72, 11, 11);
+}
+
+.link-text {
+    font-family: "Lucida Handwriting", cursive;
+    color: rgb(114, 26, 26);
+}
+
+.link-text:hover {
+    color: rgb(133, 62, 62);
+}
+
+.glass-img {
+    width: 180px; 
+    height: 180px;
+
+    /* Resmin kutuyu tam doldurmasını ve bozulmamasını sağlar */
+    object-fit: cover; 
+    
+    /* Resmin odak noktasını merkezde tutar */
+    object-position: center; 
+
+    /* Kenar yumuşatma ve çerçeve */
+    border-radius: 10px; 
+    border: 3px solid rgba(255, 255, 255, 0.5);
+    
+    /* Resmin üzerine hafif bir gölge (derinlik katar) */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.foodTitle{
+    font-family: "Lucida Handwriting", cursive;
+    color: darkred;
+}
